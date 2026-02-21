@@ -67,7 +67,7 @@ export default function Select({
     }, [isOpen, searchable])
 
     return (
-        <div className={cn("flex flex-col gap-[var(--space-1)] w-full relative", className)} ref={containerRef}>
+        <div className="flex flex-col gap-[var(--space-1)] w-full relative" ref={containerRef}>
             {label && (
                 <label className="text-[12px] font-medium uppercase tracking-wider text-[var(--text-muted)] font-mono">
                     {label}
@@ -83,6 +83,7 @@ export default function Select({
                     'hover:border-[var(--border-strong)]',
                     isOpen && 'border-[var(--primary-main)] ring-1 ring-[var(--primary-main)]',
                     error && 'border-[var(--status-error)]',
+                    className
                 )}
             >
                 <span className={cn("truncate", !selectedOption && "text-[var(--text-muted)]")}>
